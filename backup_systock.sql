@@ -410,4 +410,3 @@ ALTER TABLE ONLY public.produtos_filial
 --
 
 \unrestrict xipo1dTAGsXRmAYeaNPUcFP1C5NiGIT2cFdQhxWNLDMQN72hsSqbW4YXJeEBt14
-
